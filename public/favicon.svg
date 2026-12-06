@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Separationslabbet">
+<rect width="64" height="64" rx="14" fill="#2F6B4F"/>
+<path d="M10 17h44L38 37h-12z" fill="#FBF7EF"/>
+<path d="M13 19h38l-9 12H22z" fill="#C9A86A"/>
+<rect x="28" y="37" width="8" height="9" fill="#FBF7EF"/>
+<path d="M32 46q7 7 0 13q-7-6 0-13z" fill="#7FB6CF"/>
+</svg>
