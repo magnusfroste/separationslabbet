@@ -46,7 +46,7 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
 #spel{flex:1 1 auto;display:flex;flex-direction:column;gap:8px;padding:6px 12px 12px 92px;min-height:0}
 #fragText{font-size:1.25rem;line-height:1.35;margin:2px 0 0;font-weight:600;max-width:980px}
 #scen{flex:1 1 auto;position:relative;min-height:150px;background:var(--vatten);border:2px solid var(--kant);border-radius:16px;overflow:hidden}
-#duk{display:block;width:100%;height:100%}
+#duk{display:block;position:absolute;inset:0;width:100%;height:100%}
 #kotte{position:absolute;width:54px;height:54px;right:8px;bottom:6px;pointer-events:none}
 #kotte svg{width:100%;height:100%;display:block}
 #kotte.hopp{animation:hopp .28s ease}
@@ -63,8 +63,10 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
 @keyframes skaka{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 .svar[disabled]{cursor:default}
 
-#svarText{min-height:1.4em;font-size:1.05rem;line-height:1.35;margin:0;font-weight:600}
+#svarText{flex:0 0 auto;min-height:1.4em;font-size:1.05rem;line-height:1.35;margin:0;font-weight:600}
 #svarText.ratt{color:#1a8a44}
+.nastarad{flex:0 0 auto;display:flex;justify-content:center;margin:0}
+.nastarad .play{margin:0}
 
 /* ---------- slutruta ---------- */
 #ruta{position:fixed;inset:0;background:var(--papper);display:grid;place-items:center;z-index:60;padding:20px}
